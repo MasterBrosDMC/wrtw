@@ -1,0 +1,25 @@
+{
+  "pea_shoot": {
+    "sounds": [
+      "pvz2:pea_shoot"
+    ]
+  },
+  "zombies_coming": {
+    "sounds": [
+      "pvz2:zombies_coming"
+    ]
+  },
+  "lawn_mower": {
+    "sounds": [
+      "pvz2:lawn_mower"
+    ]
+  },
+  "pvz_theme": {
+    "sounds": [
+      {
+        "name": "pvz2:pvz_theme",
+        "stream": true
+      }
+    ]
+  }
+}
