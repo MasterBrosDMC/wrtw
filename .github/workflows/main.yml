@@ -1,7 +1,7 @@
-name: Compilar Mod PvZ 2 (Minecraft 26.3)
-
-on: [push, workflow_dispatch]
-
+name: Build PvZ2
+on:
+  push:
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
